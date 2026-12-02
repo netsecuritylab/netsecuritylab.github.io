@@ -41,8 +41,8 @@ enrico-bassetti:
 
 edoardo-di-paolo:
   name: "Edoardo Di Paolo"
-  role: "PhD Student"
-  rank: 3
+  role: "External Collaborators"
+  rank: 2
   image: "assets/images/edoardo_di_paolo_2024.jpg"
   interests: "Social Network Anomaly Detection, Network Security"
   contacts:
@@ -100,12 +100,12 @@ giovanni-pimpinella:
   role: "PhD Student"
   rank: 3
   image: "assets/images/default_avatar_male.svg"
-  interests: "Network Traffic Analysis, Evasive Malware Analysis"
+  interests: "Mobile Encrypted Network Traffic Analysis"
   contacts:
     email:
       icon: "bi bi-envelope"
       value: "mailto:pimpinella@di.uniroma1.it"
-      show: false
+      show: true
       description: "Email"
     scholar:
       icon: "bi bi-journal"
