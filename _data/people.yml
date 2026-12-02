@@ -99,7 +99,7 @@ giovanni-pimpinella:
   name: "Giovanni Pimpinella"
   role: "PhD Student"
   rank: 3
-  image: "assets/images/default_avatar_male.svg"
+  image: "assets/images/giovanni_pimpinella.jpg"
   interests: "Mobile Encrypted Network Traffic Analysis"
   contacts:
     email:
