@@ -1,57 +1,84 @@
-- name: Andrea Di Paolo
-  thesis: "Vulnerability assessment of MQTT broker with fuzzing and stress testing"
+# 2026 (alphabetically ordered)
+
+- name: Alessandro Carboni
+  thesis: ""
   current: true
   tags:
-    - MQTT
+    - AI Security
 
-- name: Antonio Cordeiro
-  thesis: "Improving Bot Detection with Language Model Embeddings and Graph Representations"
+- name: Angelo Betza
+  thesis: "Assessing the Role of Packet Headers and Encrypted Payload in Pre-trained Traffic Classifiers: An Ablation Study on ET-BERT"
+  current: false
+  tags:
+    - Encrypted traffic classification
+
+- name: Beatrice Macchi
+  thesis: "Exploring Social Bots through LCS: A Multiclass Perspective"
   current: false
   tags:
     - Social Bot Detection
 
+- name: Christian Di Manno
+  thesis: "Analisi e rilevamento di covert channel basati sui protocolli IPv6 e ICMPv6"
+  current: false
+  tags:
+    - IPv6
+
+- name: Diego Salvatore Velotto
+  thesis: "Pilares: An AI-Assisted Early-Warning and School-Permanence Platform for Technical Students in the Dominican Republic"
+  current: false
+
+- name: Gianluca Monte
+  thesis: ""
+  current: true
+  tags:
+    - AI Security
+
+- name: Lorenzo Marcelo Maiolino Molento
+  thesis: "Mapping the Emerging Field of Cellular Agriculture: A Multilayer Temporal Network of Collaboration and Knowledge Flow"
+  current: true
+
+- name: Luca Capuccini
+  thesis: ""
+  current: true
+  tags:
+    - AI Security
+
+- name: Mariano Summa
+  thesis: "Analysis and implementation of covert channels on IPv6 and evaluation of their detectability through IDSs"
+  current: false
+  tags:
+    - IPv6
+
+- name: Mihnea Ioan Lucan
+  thesis: "Mining Careers for the Future: A Data Analytics Platform for Student and Graduate Trajectories"
+  current: false
+
+- name: Petar Rakocevic
+  thesis: "Internships Across Europe: A Data-Driven Analysis of Skill Demand"
+  current: false
+
+- name: Safi Ali Syed
+  thesis: "Covert Network Fingerprinting and Encrypted Traffic Correlation in iOS devices via JA4 Signature and TLS Analysis"
+  current: true
+  tags:
+    - Encrypted traffic classification
+
+# 2025 (alphabetically ordered)
+
 - name: Anastasiia Baranovska
   thesis: "Implementazione di una piattaforma per la verifica dei piani di studio"
-  current: true
+  current: false
   tags:
     - Web development
 
-- name: Fabio Figara
-  thesis: "Estensione di una piattaforma per la valutazione automatica nei
-Cyber Range"
+# 2024 (alphabetically ordered)
+
+- name: Andrea Di Paolo
+  thesis: "Vulnerability assessment of MQTT broker with fuzzing and stress testing"
   current: false
   tags:
-    - Cyber range
-
-- name: Paolo Luciano
-  thesis: "Implementazione di un valutatore automatico per simulazioni di un Cyber range"
-  current: true
-  tags:
-    - Cyber range
-
-- name: Giovanni Pimpinella
-  thesis: "Towards Perfect Labeling of Mobile Encrypted Traffic"
-  current: false
-  tags:
-    - Encrypted traffic classification
-
-- name: Federica Bianchi
-  thesis: "A Novel Multi-Perspective Approach to Encrypted Network Traffic Analysis"
-  current: false
-  tags:
-    - Encrypted traffic classification
-
-- name: Nicolò Fragale
-  thesis: "From Scraping to Bot Detection: Navigating Mastodon and the Fediverse with APIs"
-  current: false
-  tags:
-    - Dataset creation
-
-- name: Riccardo Mancini
-  thesis: "Vulnerability Assessment of Multipath TCP: a novel testing environment"
-  current: false
-  tags:
-    - MPTCP
+    - MQTT
 
 - name: Annafabia Gai
   thesis: "Image-based NIDS: from CNN models to Conditional-GAN"
@@ -59,27 +86,15 @@ Cyber Range"
   tags:
     - IDS
 
-- name: Gianluca Monte
-  thesis: "A novel model for high-quality password generation"
+- name: Antonio Cordeiro 
+  thesis: "Improving Bot Detection with Language Model Embeddings and Graph Representations"
   current: false
   tags:
-    - Password Generator
+    - Social Bot Detection
 
-- name: Fabrizio Chiaretti
-  thesis: "Uncovering IPv6 Vulnerabilities in Fragmentation and Header Chain Handling: Development of Fragmentron6 as a Comprehensive Detection Tool"
+- name: Daniele Ferracci
+  thesis: "Analisi della robustezza dei sistemi kernel anti-cheat"
   current: false
-  tags:
-    - IPv6
-
-- name: Matteo Alleva
-  thesis: "Realizzazione di una Infrastruttura con Tecnologia Check Point per l'Analisi dei Covert Channel IPv6"
-  current: false
-
-- name: Leonardo Scappatura
-  thesis: "Deep Learning Model for Encrypted Network Traffic Analysis"
-  current: false
-  tags:
-    - Encrypted traffic classification
 
 - name: Davide Di Campi
   thesis: "Gamified Learning: an educational infrastructure for Cybersecurity"
@@ -87,15 +102,73 @@ Cyber Range"
   tags:
     - Cyber range
 
-- name: Daniele Ferracci
-  thesis: "Analisi della robustezza dei sistemi kernel anti-cheat"
+- name: Fabio Figara
+  thesis: "Estensione di una piattaforma per la valutazione automatica nei Cyber Range"
   current: false
+  tags:
+    - Cyber range
+
+- name: Fabrizio Chiaretti
+  thesis: "Uncovering IPv6 Vulnerabilities in Fragmentation and Header Chain Handling: Development of Fragmentron6 as a Comprehensive Detection Tool"
+  current: false
+  tags:
+    - IPv6
+
+- name: Federica Bianchi
+  thesis: "A Novel Multi-Perspective Approach to Encrypted Network Traffic Analysis"
+  current: false
+  tags:
+    - Encrypted traffic classification
+
+- name: Gianluca Monte
+  thesis: "A novel model for high-quality password generation"
+  current: false
+  tags:
+    - Password Generator
+
+- name: Giovanni Pimpinella
+  thesis: "Towards Perfect Labeling of Mobile Encrypted Traffic"
+  current: false
+  tags:
+    - Encrypted traffic classification
+
+- name: Leonardo Scappatura
+  thesis: "Deep Learning Model for Encrypted Network Traffic Analysis"
+  current: false
+  tags:
+    - Encrypted traffic classification
+
+- name: Matteo Alleva
+  thesis: "Realizzazione di una Infrastruttura con Tecnologia Check Point per l'Analisi dei Covert Channel IPv6"
+  current: false
+  tags:
+    - IPv6
+    
+- name: Nicolò Fragale
+  thesis: "From Scraping to Bot Detection: Navigating Mastodon and the Fediverse with APIs"
+  current: false
+  tags:
+    - Dataset creation
+
+- name: Paolo Luciano
+  thesis: "Implementazione di un valutatore automatico per simulazioni di un Cyber range"
+  current: false
+  tags:
+    - Cyber range
 
 - name: Radek Di Luca
   thesis: "MQTT over TLS Security assessment"
   current: false
   tags:
     - MQTT
+
+- name: Riccardo Mancini
+  thesis: "Vulnerability Assessment of Multipath TCP: a novel testing environment"
+  current: false
+  tags:
+    - MPTCP
+
+# up to 2023
 
 - name: Vincenzo Casanova
   thesis: "From SIEM to XDR: a study of their complementary and competitive roles in the cybersecurity landscape"
